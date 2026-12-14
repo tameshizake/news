@@ -2,6 +2,24 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-15-chiba-sake-craft",
+      "date": "2026-12-15",
+      "kind": "news",
+      "title": "千葉の 28 蔵が集まる「CHIBA SAKE & CRAFT FESTIVAL 2027」が、3 月 22 日にペリエ千葉で開かれる",
+      "body": "千葉県内の 28 の蔵の日本酒およそ 140 種と、酒の肴、県内の作り手の器を集めた催しが、2027 年 3 月 22 日にペリエ千葉で初めて開かれます。入り方や時間は元の記事で確かめてください。",
+      "source": "CHIBA SAKE & CRAFT FESTIVAL 2027(PR TIMES)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000061520.html"
+    },
+    {
+      "id": "2026-12-15-asahi-gantan-shibori",
+      "date": "2026-12-15",
+      "kind": "news",
+      "title": "朝日酒造が、新春の限定の酒「元旦しぼり」を出す",
+      "body": "朝日酒造が、毎年新春に出している限定の日本酒「元旦しぼり」を、今度の正月に向けて売り出します。買える所や日にちは元の記事で確かめてください。",
+      "source": "朝日酒造(PR TIMES)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000094.000028013.html"
+    },
+    {
       "id": "2026-12-13-sakegacha-popup",
       "date": "2026-12-13",
       "kind": "news",
